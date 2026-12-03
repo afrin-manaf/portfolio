@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Afrin K. A. Manaf | M.Tech Portfolio</title>
+  <meta name="description" content="Portfolio of Afrin Kaithavalapil Abdul Manaf, M.Tech first-year student at CUSAT.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <header class="navbar" id="navbar">
+    <a href="#home" class="logo" aria-label="Go to top">Afrin<span>.</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="navMenu" aria-label="Main navigation">
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#activities">Activities</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="theme-btn" id="themeBtn" aria-label="Switch between dark and light mode">☀</button>
+  </header>
+
+  <main>
+    <!-- ========== HERO ========== -->
+    <section id="home" class="hero">
+      <div class="floaters" aria-hidden="true"><!-- floating code symbols are added by script.js --></div>
+      <div class="hero-text">
+        <p class="hero-hello">Hello, I'm</p>
+        <h1>Afrin Kaithavalapil Abdul Manaf</h1>
+        <p class="hero-role">M.Tech 1st-Year Student · <span id="typing" aria-live="off"></span><span class="cursor">|</span></p>
+        <p class="hero-college">Cochin University of Science and Technology</p>
+        <!-- EDIT: change this introduction to your own words -->
+        <p class="hero-intro">An enthusiastic computer science student, with a BCA background, who is passionate about programming, technology, problem-solving and building creative digital solutions. Currently exploring advanced topics and developing practical skills through projects and continuous learning.</p>
+        <div class="hero-buttons">
+          <a href="assets/resume.pdf" class="btn btn-primary" download>Download Resume</a>
+          <a href="#projects" class="btn btn-outline">View My Projects</a>
+        </div>
+        <div class="social-links">
+          <!-- EDIT: replace with your real profile links -->
+          <a href="https://github.com/your-username" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/your-username" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <!-- EDIT: put your photo in assets/images/profile.jpg and replace this div with:
+             <img src="assets/images/profile.jpg" alt="Photo of Afrin"> -->
+        <div class="photo-placeholder" role="img" aria-label="Profile photo placeholder">
+          <span>AK</span>
+          <small>Add your photo</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT + EDUCATION ========== -->
+    <section id="about" class="section reveal">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <!-- EDIT: replace the placeholder paragraphs with your own story -->
+          <p><strong>Background.</strong> I completed my BCA before starting my M.Tech at CUSAT. [Add a sentence about your studies so far.]</p>
+          <p><strong>Why computer science.</strong> [Write what first made you curious about computers and programming.]</p>
+          <p><strong>Programming interests.</strong> [Mention the languages, problems or areas you enjoy most.]</p>
+          <p><strong>Learning goals.</strong> [What do you want to learn during your M.Tech?]</p>
+          <p><strong>Career aspirations.</strong> [Where would you like this journey to take you?]</p>
+        </div>
+        <div class="timeline" id="educationTimeline" aria-label="Education timeline"></div>
+      </div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section id="skills" class="section alt reveal">
+      <h2 class="section-title">Technical Skills</h2>
+      <p class="section-sub">Bars show where I am today, not where I want to be. Click × on a card to hide a skill you have not learned yet.</p>
+      <div id="skillsContainer"></div>
+      <button class="btn btn-outline small" id="resetSkills">Restore all skills</button>
+    </section>
+
+    <!-- ========== ACHIEVEMENTS ========== -->
+    <section id="achievements" class="section achievements reveal">
+      <h2 class="section-title">Achievements</h2>
+      <p class="section-sub">Every entry below is a <strong>sample placeholder</strong>. Replace each one with a real achievement, or delete it.</p>
+      <div class="filters" id="achFilters" role="group" aria-label="Filter achievements by category"></div>
+      <div class="card-grid" id="achGrid"></div>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <section id="projects" class="section alt reveal">
+      <h2 class="section-title">Projects</h2>
+      <p class="section-sub">Sample project ideas. Click a card to read more, then replace the links with your own repositories.</p>
+      <div class="card-grid" id="projectGrid"></div>
+    </section>
+
+    <!-- ========== CERTIFICATIONS ========== -->
+    <section id="certifications" class="section reveal">
+      <h2 class="section-title">Certifications</h2>
+      <p class="section-sub">Placeholders only. Add a real certificate image to <code>assets/certificates/</code> for each one you earn.</p>
+      <div class="card-grid" id="certGrid"></div>
+    </section>
+
+    <!-- ========== WORKSHOPS & ACTIVITIES ========== -->
+    <section id="activities" class="section alt reveal">
+      <h2 class="section-title">Workshops and Activities</h2>
+      <div class="timeline wide" id="activityTimeline" aria-label="Activities timeline"></div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact" class="section reveal">
+      <h2 class="section-title">Contact</h2>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p>Questions, project ideas or a study group? Write to me.</p>
+          <!-- EDIT: use your real details -->
+          <ul>
+            <li><strong>Email:</strong> <a href="mailto:your.email@example.com">your.email@example.com</a></li>
+            <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/your-username" target="_blank" rel="noopener">linkedin.com/in/your-username</a></li>
+            <li><strong>GitHub:</strong> <a href="https://github.com/your-username" target="_blank" rel="noopener">github.com/your-username</a></li>
+            <li><strong>Location:</strong> Kochi, India</li>
+          </ul>
+        </div>
+        <form id="contactForm" novalidate>
+          <label for="name">Name</label>
+          <input id="name" type="text" autocomplete="name">
+          <span class="error" id="nameError"></span>
+
+          <label for="email">Email</label>
+          <input id="email" type="email" autocomplete="email">
+          <span class="error" id="emailError"></span>
+
+          <label for="subject">Subject</label>
+          <input id="subject" type="text">
+          <span class="error" id="subjectError"></span>
+
+          <label for="message">Message</label>
+          <textarea id="message" rows="5"></textarea>
+          <span class="error" id="messageError"></span>
+
+          <button type="submit" class="btn btn-primary">Open in my email app</button>
+          <p class="form-note">This site has no server. A valid form opens your email app with the message filled in.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Afrin Kaithavalapil Abdul Manaf. Built with HTML, CSS and JavaScript.</p>
+  </footer>
+
+  <!-- Back-to-top button -->
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+  <!-- Certificate / proof preview popup -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose" aria-label="Close preview">×</button>
+      <h3 id="modalTitle"></h3>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Small message popup -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
